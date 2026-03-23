@@ -1,0 +1,22 @@
+[project]
+name = "mini-aes-python-implementation"
+version = "0.1.0"
+description = "Educational Mini-AES implementation with GUI demos and square attack examples"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Contributors" }
+]
+keywords = ["cryptography", "mini-aes", "education", "square-attack", "python"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Intended Audience :: Education",
+  "Topic :: Security :: Cryptography"
+]
+
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+

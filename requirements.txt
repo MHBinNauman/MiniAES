@@ -1,0 +1,6 @@
+# Runtime dependencies
+# tkinter is part of the Python standard distribution on most platforms.
+
+# Dev/test dependencies can be installed as needed:
+# pytest
+
